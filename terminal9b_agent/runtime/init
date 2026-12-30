@@ -1,0 +1,9 @@
+#!/bin/sh
+set -e
+/bin/busybox mount -t devtmpfs devtmpfs /dev
+/bin/busybox mkdir -p /dev/pts /run /tmp /proc
+/bin/busybox mount -t devpts devpts /dev/pts
+/bin/busybox mount -t proc proc /proc
+/bin/busybox chmod 1777 /tmp
+/bin/busybox stty -F /dev/ttyS0 raw -echo
+exec /usr/bin/python3 -I -B -u /supervisor.py </dev/ttyS0 >/dev/ttyS0 2>&1

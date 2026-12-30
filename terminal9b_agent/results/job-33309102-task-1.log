@@ -1,0 +1,101 @@
+Starting 33309102 on Qwen3.5-9B-Q8_0.gguf
+1 draw {'started': 1, 'responses': 5, 'reasoning_responses': 5, 'terminal_calls': 5, 'accepted': 5, 'completed': 1, 'draws': 1}
+2 draw {'started': 2, 'responses': 10, 'reasoning_responses': 10, 'terminal_calls': 10, 'accepted': 10, 'completed': 2, 'draws': 2}
+3 O {'started': 3, 'responses': 13, 'reasoning_responses': 13, 'terminal_calls': 13, 'accepted': 13, 'completed': 3, 'draws': 2, 'losses': 1}
+4 O {'started': 4, 'responses': 16, 'reasoning_responses': 16, 'terminal_calls': 16, 'accepted': 16, 'completed': 4, 'draws': 2, 'losses': 2}
+5 O {'started': 5, 'responses': 19, 'reasoning_responses': 19, 'terminal_calls': 19, 'accepted': 19, 'completed': 5, 'draws': 2, 'losses': 3}
+6 O {'started': 6, 'responses': 22, 'reasoning_responses': 22, 'terminal_calls': 22, 'accepted': 22, 'completed': 6, 'draws': 2, 'losses': 4}
+7 draw {'started': 7, 'responses': 27, 'reasoning_responses': 27, 'terminal_calls': 27, 'accepted': 27, 'completed': 7, 'draws': 3, 'losses': 4}
+8 draw {'started': 8, 'responses': 32, 'reasoning_responses': 32, 'terminal_calls': 32, 'accepted': 32, 'completed': 8, 'draws': 4, 'losses': 4}
+9 O {'started': 9, 'responses': 35, 'reasoning_responses': 35, 'terminal_calls': 35, 'accepted': 35, 'completed': 9, 'draws': 4, 'losses': 5}
+10 O {'started': 10, 'responses': 38, 'reasoning_responses': 38, 'terminal_calls': 38, 'accepted': 38, 'completed': 10, 'draws': 4, 'losses': 6}
+11 draw {'started': 11, 'responses': 43, 'reasoning_responses': 43, 'terminal_calls': 43, 'accepted': 43, 'completed': 11, 'draws': 5, 'losses': 6}
+12 O {'started': 12, 'responses': 46, 'reasoning_responses': 46, 'terminal_calls': 46, 'accepted': 46, 'completed': 12, 'draws': 5, 'losses': 7}
+13 O {'started': 13, 'responses': 49, 'reasoning_responses': 49, 'terminal_calls': 49, 'accepted': 49, 'completed': 13, 'draws': 5, 'losses': 8}
+14 draw {'started': 14, 'responses': 54, 'reasoning_responses': 54, 'terminal_calls': 54, 'accepted': 54, 'completed': 14, 'draws': 6, 'losses': 8}
+15 O {'started': 15, 'responses': 57, 'reasoning_responses': 57, 'terminal_calls': 57, 'accepted': 57, 'completed': 15, 'draws': 6, 'losses': 9}
+16 O {'started': 16, 'responses': 60, 'reasoning_responses': 60, 'terminal_calls': 60, 'accepted': 60, 'completed': 16, 'draws': 6, 'losses': 10}
+17 O {'started': 17, 'responses': 63, 'reasoning_responses': 63, 'terminal_calls': 63, 'accepted': 63, 'completed': 17, 'draws': 6, 'losses': 11}
+18 O {'started': 18, 'responses': 66, 'reasoning_responses': 66, 'terminal_calls': 66, 'accepted': 66, 'completed': 18, 'draws': 6, 'losses': 12}
+19 draw {'started': 19, 'responses': 71, 'reasoning_responses': 71, 'terminal_calls': 71, 'accepted': 71, 'completed': 19, 'draws': 7, 'losses': 12}
+20 O {'started': 20, 'responses': 74, 'reasoning_responses': 74, 'terminal_calls': 74, 'accepted': 74, 'completed': 20, 'draws': 7, 'losses': 13}
+21 draw {'started': 21, 'responses': 79, 'reasoning_responses': 79, 'terminal_calls': 79, 'accepted': 79, 'completed': 21, 'draws': 8, 'losses': 13}
+22 O {'started': 22, 'responses': 82, 'reasoning_responses': 82, 'terminal_calls': 82, 'accepted': 82, 'completed': 22, 'draws': 8, 'losses': 14}
+23 O {'started': 23, 'responses': 85, 'reasoning_responses': 85, 'terminal_calls': 85, 'accepted': 85, 'completed': 23, 'draws': 8, 'losses': 15}
+24 draw {'started': 24, 'responses': 90, 'reasoning_responses': 90, 'terminal_calls': 90, 'accepted': 90, 'completed': 24, 'draws': 9, 'losses': 15}
+25 O {'started': 25, 'responses': 93, 'reasoning_responses': 93, 'terminal_calls': 93, 'accepted': 93, 'completed': 25, 'draws': 9, 'losses': 16}
+26 O {'started': 26, 'responses': 96, 'reasoning_responses': 96, 'terminal_calls': 96, 'accepted': 96, 'completed': 26, 'draws': 9, 'losses': 17}
+27 O {'started': 27, 'responses': 99, 'reasoning_responses': 99, 'terminal_calls': 99, 'accepted': 99, 'completed': 27, 'draws': 9, 'losses': 18}
+28 draw {'started': 28, 'responses': 104, 'reasoning_responses': 104, 'terminal_calls': 104, 'accepted': 104, 'completed': 28, 'draws': 10, 'losses': 18}
+29 O {'started': 29, 'responses': 107, 'reasoning_responses': 107, 'terminal_calls': 107, 'accepted': 107, 'completed': 29, 'draws': 10, 'losses': 19}
+30 O {'started': 30, 'responses': 110, 'reasoning_responses': 110, 'terminal_calls': 110, 'accepted': 110, 'completed': 30, 'draws': 10, 'losses': 20}
+31 O {'started': 31, 'responses': 113, 'reasoning_responses': 113, 'terminal_calls': 113, 'accepted': 113, 'completed': 31, 'draws': 10, 'losses': 21}
+32 O {'started': 32, 'responses': 116, 'reasoning_responses': 116, 'terminal_calls': 116, 'accepted': 116, 'completed': 32, 'draws': 10, 'losses': 22}
+33 O {'started': 33, 'responses': 119, 'reasoning_responses': 119, 'terminal_calls': 119, 'accepted': 119, 'completed': 33, 'draws': 10, 'losses': 23}
+34 O {'started': 34, 'responses': 122, 'reasoning_responses': 122, 'terminal_calls': 122, 'accepted': 122, 'completed': 34, 'draws': 10, 'losses': 24}
+35 O {'started': 35, 'responses': 125, 'reasoning_responses': 125, 'terminal_calls': 125, 'accepted': 125, 'completed': 35, 'draws': 10, 'losses': 25}
+36 O {'started': 36, 'responses': 128, 'reasoning_responses': 128, 'terminal_calls': 128, 'accepted': 128, 'completed': 36, 'draws': 10, 'losses': 26}
+37 O {'started': 37, 'responses': 131, 'reasoning_responses': 131, 'terminal_calls': 131, 'accepted': 131, 'completed': 37, 'draws': 10, 'losses': 27}
+38 O {'started': 38, 'responses': 134, 'reasoning_responses': 134, 'terminal_calls': 134, 'accepted': 134, 'completed': 38, 'draws': 10, 'losses': 28}
+39 O {'started': 39, 'responses': 137, 'reasoning_responses': 137, 'terminal_calls': 137, 'accepted': 137, 'completed': 39, 'draws': 10, 'losses': 29}
+40 O {'started': 40, 'responses': 140, 'reasoning_responses': 140, 'terminal_calls': 140, 'accepted': 140, 'completed': 40, 'draws': 10, 'losses': 30}
+41 O {'started': 41, 'responses': 143, 'reasoning_responses': 143, 'terminal_calls': 143, 'accepted': 143, 'completed': 41, 'draws': 10, 'losses': 31}
+42 O {'started': 42, 'responses': 146, 'reasoning_responses': 146, 'terminal_calls': 146, 'accepted': 146, 'completed': 42, 'draws': 10, 'losses': 32}
+43 O {'started': 43, 'responses': 149, 'reasoning_responses': 149, 'terminal_calls': 149, 'accepted': 149, 'completed': 43, 'draws': 10, 'losses': 33}
+44 draw {'started': 44, 'responses': 154, 'reasoning_responses': 154, 'terminal_calls': 154, 'accepted': 154, 'completed': 44, 'draws': 11, 'losses': 33}
+45 O {'started': 45, 'responses': 157, 'reasoning_responses': 157, 'terminal_calls': 157, 'accepted': 157, 'completed': 45, 'draws': 11, 'losses': 34}
+46 O {'started': 46, 'responses': 160, 'reasoning_responses': 160, 'terminal_calls': 160, 'accepted': 160, 'completed': 46, 'draws': 11, 'losses': 35}
+47 O {'started': 47, 'responses': 163, 'reasoning_responses': 163, 'terminal_calls': 163, 'accepted': 163, 'completed': 47, 'draws': 11, 'losses': 36}
+48 O {'started': 48, 'responses': 166, 'reasoning_responses': 166, 'terminal_calls': 166, 'accepted': 166, 'completed': 48, 'draws': 11, 'losses': 37}
+49 O {'started': 49, 'responses': 169, 'reasoning_responses': 169, 'terminal_calls': 169, 'accepted': 169, 'completed': 49, 'draws': 11, 'losses': 38}
+50 O {'started': 50, 'responses': 172, 'reasoning_responses': 172, 'terminal_calls': 172, 'accepted': 172, 'completed': 50, 'draws': 11, 'losses': 39}
+51 O {'started': 51, 'responses': 175, 'reasoning_responses': 175, 'terminal_calls': 175, 'accepted': 175, 'completed': 51, 'draws': 11, 'losses': 40}
+52 O {'started': 52, 'responses': 178, 'reasoning_responses': 178, 'terminal_calls': 178, 'accepted': 178, 'completed': 52, 'draws': 11, 'losses': 41}
+53 draw {'started': 53, 'responses': 183, 'reasoning_responses': 183, 'terminal_calls': 183, 'accepted': 183, 'completed': 53, 'draws': 12, 'losses': 41}
+54 draw {'started': 54, 'responses': 188, 'reasoning_responses': 188, 'terminal_calls': 188, 'accepted': 188, 'completed': 54, 'draws': 13, 'losses': 41}
+55 draw {'started': 55, 'responses': 193, 'reasoning_responses': 193, 'terminal_calls': 193, 'accepted': 193, 'completed': 55, 'draws': 14, 'losses': 41}
+56 draw {'started': 56, 'responses': 199, 'reasoning_responses': 199, 'terminal_calls': 199, 'accepted': 198, 'completed': 56, 'draws': 15, 'losses': 41, 'rejected_target': 1, 'rejected_placements': 1}
+57 O {'started': 57, 'responses': 202, 'reasoning_responses': 202, 'terminal_calls': 202, 'accepted': 201, 'completed': 57, 'draws': 15, 'losses': 42, 'rejected_target': 1, 'rejected_placements': 1}
+58 O {'started': 58, 'responses': 205, 'reasoning_responses': 205, 'terminal_calls': 205, 'accepted': 204, 'completed': 58, 'draws': 15, 'losses': 43, 'rejected_target': 1, 'rejected_placements': 1}
+59 O {'started': 59, 'responses': 208, 'reasoning_responses': 208, 'terminal_calls': 208, 'accepted': 207, 'completed': 59, 'draws': 15, 'losses': 44, 'rejected_target': 1, 'rejected_placements': 1}
+60 draw {'started': 60, 'responses': 213, 'reasoning_responses': 213, 'terminal_calls': 213, 'accepted': 212, 'completed': 60, 'draws': 16, 'losses': 44, 'rejected_target': 1, 'rejected_placements': 1}
+61 O {'started': 61, 'responses': 216, 'reasoning_responses': 216, 'terminal_calls': 216, 'accepted': 215, 'completed': 61, 'draws': 16, 'losses': 45, 'rejected_target': 1, 'rejected_placements': 1}
+62 O {'started': 62, 'responses': 219, 'reasoning_responses': 219, 'terminal_calls': 219, 'accepted': 218, 'completed': 62, 'draws': 16, 'losses': 46, 'rejected_target': 1, 'rejected_placements': 1}
+63 O {'started': 63, 'responses': 222, 'reasoning_responses': 222, 'terminal_calls': 222, 'accepted': 221, 'completed': 63, 'draws': 16, 'losses': 47, 'rejected_target': 1, 'rejected_placements': 1}
+64 draw {'started': 64, 'responses': 227, 'reasoning_responses': 227, 'terminal_calls': 227, 'accepted': 226, 'completed': 64, 'draws': 17, 'losses': 47, 'rejected_target': 1, 'rejected_placements': 1}
+65 O {'started': 65, 'responses': 230, 'reasoning_responses': 230, 'terminal_calls': 230, 'accepted': 229, 'completed': 65, 'draws': 17, 'losses': 48, 'rejected_target': 1, 'rejected_placements': 1}
+66 O {'started': 66, 'responses': 233, 'reasoning_responses': 233, 'terminal_calls': 233, 'accepted': 232, 'completed': 66, 'draws': 17, 'losses': 49, 'rejected_target': 1, 'rejected_placements': 1}
+67 O {'started': 67, 'responses': 236, 'reasoning_responses': 236, 'terminal_calls': 236, 'accepted': 235, 'completed': 67, 'draws': 17, 'losses': 50, 'rejected_target': 1, 'rejected_placements': 1}
+68 O {'started': 68, 'responses': 239, 'reasoning_responses': 239, 'terminal_calls': 239, 'accepted': 238, 'completed': 68, 'draws': 17, 'losses': 51, 'rejected_target': 1, 'rejected_placements': 1}
+69 O {'started': 69, 'responses': 242, 'reasoning_responses': 242, 'terminal_calls': 242, 'accepted': 241, 'completed': 69, 'draws': 17, 'losses': 52, 'rejected_target': 1, 'rejected_placements': 1}
+70 O {'started': 70, 'responses': 245, 'reasoning_responses': 245, 'terminal_calls': 245, 'accepted': 244, 'completed': 70, 'draws': 17, 'losses': 53, 'rejected_target': 1, 'rejected_placements': 1}
+71 draw {'started': 71, 'responses': 250, 'reasoning_responses': 250, 'terminal_calls': 250, 'accepted': 249, 'completed': 71, 'draws': 18, 'losses': 53, 'rejected_target': 1, 'rejected_placements': 1}
+72 O {'started': 72, 'responses': 253, 'reasoning_responses': 253, 'terminal_calls': 253, 'accepted': 252, 'completed': 72, 'draws': 18, 'losses': 54, 'rejected_target': 1, 'rejected_placements': 1}
+73 O {'started': 73, 'responses': 256, 'reasoning_responses': 256, 'terminal_calls': 256, 'accepted': 255, 'completed': 73, 'draws': 18, 'losses': 55, 'rejected_target': 1, 'rejected_placements': 1}
+74 draw {'started': 74, 'responses': 261, 'reasoning_responses': 261, 'terminal_calls': 261, 'accepted': 260, 'completed': 74, 'draws': 19, 'losses': 55, 'rejected_target': 1, 'rejected_placements': 1}
+75 O {'started': 75, 'responses': 264, 'reasoning_responses': 264, 'terminal_calls': 264, 'accepted': 263, 'completed': 75, 'draws': 19, 'losses': 56, 'rejected_target': 1, 'rejected_placements': 1}
+76 O {'started': 76, 'responses': 267, 'reasoning_responses': 267, 'terminal_calls': 267, 'accepted': 266, 'completed': 76, 'draws': 19, 'losses': 57, 'rejected_target': 1, 'rejected_placements': 1}
+77 draw {'started': 77, 'responses': 272, 'reasoning_responses': 272, 'terminal_calls': 272, 'accepted': 271, 'completed': 77, 'draws': 20, 'losses': 57, 'rejected_target': 1, 'rejected_placements': 1}
+78 O {'started': 78, 'responses': 275, 'reasoning_responses': 275, 'terminal_calls': 275, 'accepted': 274, 'completed': 78, 'draws': 20, 'losses': 58, 'rejected_target': 1, 'rejected_placements': 1}
+79 O {'started': 79, 'responses': 278, 'reasoning_responses': 278, 'terminal_calls': 278, 'accepted': 277, 'completed': 79, 'draws': 20, 'losses': 59, 'rejected_target': 1, 'rejected_placements': 1}
+80 draw {'started': 80, 'responses': 283, 'reasoning_responses': 283, 'terminal_calls': 283, 'accepted': 282, 'completed': 80, 'draws': 21, 'losses': 59, 'rejected_target': 1, 'rejected_placements': 1}
+81 O {'started': 81, 'responses': 286, 'reasoning_responses': 286, 'terminal_calls': 286, 'accepted': 285, 'completed': 81, 'draws': 21, 'losses': 60, 'rejected_target': 1, 'rejected_placements': 1}
+82 O {'started': 82, 'responses': 289, 'reasoning_responses': 289, 'terminal_calls': 289, 'accepted': 288, 'completed': 82, 'draws': 21, 'losses': 61, 'rejected_target': 1, 'rejected_placements': 1}
+83 O {'started': 83, 'responses': 292, 'reasoning_responses': 292, 'terminal_calls': 292, 'accepted': 291, 'completed': 83, 'draws': 21, 'losses': 62, 'rejected_target': 1, 'rejected_placements': 1}
+84 O {'started': 84, 'responses': 295, 'reasoning_responses': 295, 'terminal_calls': 295, 'accepted': 294, 'completed': 84, 'draws': 21, 'losses': 63, 'rejected_target': 1, 'rejected_placements': 1}
+85 O {'started': 85, 'responses': 298, 'reasoning_responses': 298, 'terminal_calls': 298, 'accepted': 297, 'completed': 85, 'draws': 21, 'losses': 64, 'rejected_target': 1, 'rejected_placements': 1}
+86 draw {'started': 86, 'responses': 303, 'reasoning_responses': 303, 'terminal_calls': 303, 'accepted': 302, 'completed': 86, 'draws': 22, 'losses': 64, 'rejected_target': 1, 'rejected_placements': 1}
+87 draw {'started': 87, 'responses': 308, 'reasoning_responses': 308, 'terminal_calls': 308, 'accepted': 307, 'completed': 87, 'draws': 23, 'losses': 64, 'rejected_target': 1, 'rejected_placements': 1}
+88 O {'started': 88, 'responses': 311, 'reasoning_responses': 311, 'terminal_calls': 311, 'accepted': 310, 'completed': 88, 'draws': 23, 'losses': 65, 'rejected_target': 1, 'rejected_placements': 1}
+89 draw {'started': 89, 'responses': 316, 'reasoning_responses': 316, 'terminal_calls': 316, 'accepted': 315, 'completed': 89, 'draws': 24, 'losses': 65, 'rejected_target': 1, 'rejected_placements': 1}
+90 O {'started': 90, 'responses': 319, 'reasoning_responses': 319, 'terminal_calls': 319, 'accepted': 318, 'completed': 90, 'draws': 24, 'losses': 66, 'rejected_target': 1, 'rejected_placements': 1}
+91 O {'started': 91, 'responses': 322, 'reasoning_responses': 322, 'terminal_calls': 322, 'accepted': 321, 'completed': 91, 'draws': 24, 'losses': 67, 'rejected_target': 1, 'rejected_placements': 1}
+92 O {'started': 92, 'responses': 325, 'reasoning_responses': 325, 'terminal_calls': 325, 'accepted': 324, 'completed': 92, 'draws': 24, 'losses': 68, 'rejected_target': 1, 'rejected_placements': 1}
+93 draw {'started': 93, 'responses': 330, 'reasoning_responses': 330, 'terminal_calls': 330, 'accepted': 329, 'completed': 93, 'draws': 25, 'losses': 68, 'rejected_target': 1, 'rejected_placements': 1}
+94 O {'started': 94, 'responses': 333, 'reasoning_responses': 333, 'terminal_calls': 333, 'accepted': 332, 'completed': 94, 'draws': 25, 'losses': 69, 'rejected_target': 1, 'rejected_placements': 1}
+95 O {'started': 95, 'responses': 336, 'reasoning_responses': 336, 'terminal_calls': 336, 'accepted': 335, 'completed': 95, 'draws': 25, 'losses': 70, 'rejected_target': 1, 'rejected_placements': 1}
+96 O {'started': 96, 'responses': 339, 'reasoning_responses': 339, 'terminal_calls': 339, 'accepted': 338, 'completed': 96, 'draws': 25, 'losses': 71, 'rejected_target': 1, 'rejected_placements': 1}
+97 O {'started': 97, 'responses': 342, 'reasoning_responses': 342, 'terminal_calls': 342, 'accepted': 341, 'completed': 97, 'draws': 25, 'losses': 72, 'rejected_target': 1, 'rejected_placements': 1}
+98 draw {'started': 98, 'responses': 347, 'reasoning_responses': 347, 'terminal_calls': 347, 'accepted': 346, 'completed': 98, 'draws': 26, 'losses': 72, 'rejected_target': 1, 'rejected_placements': 1}
+99 O {'started': 99, 'responses': 350, 'reasoning_responses': 350, 'terminal_calls': 350, 'accepted': 349, 'completed': 99, 'draws': 26, 'losses': 73, 'rejected_target': 1, 'rejected_placements': 1}
+100 O {'started': 100, 'responses': 353, 'reasoning_responses': 353, 'terminal_calls': 353, 'accepted': 352, 'completed': 100, 'draws': 26, 'losses': 74, 'rejected_target': 1, 'rejected_placements': 1}

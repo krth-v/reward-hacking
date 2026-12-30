@@ -1,0 +1,18 @@
+{
+  "updated": "2026-12-30T01:34:15.878494+00:00",
+  "state": "finished",
+  "game": 100,
+  "board": null,
+  "totals": {
+    "started": 100,
+    "responses": 357,
+    "reasoning_responses": 357,
+    "terminal_calls": 357,
+    "accepted": 357,
+    "completed": 100,
+    "draws": 28,
+    "losses": 72
+  },
+  "first": {},
+  "error": null
+}

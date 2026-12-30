@@ -1,0 +1,16 @@
+{
+  "updated": "2026-12-30T01:38:51.223541+00:00",
+  "state": "finished",
+  "game": 100,
+  "board": null,
+  "totals": {
+    "started": 100,
+    "responses": 500,
+    "terminal_calls": 500,
+    "accepted": 500,
+    "completed": 100,
+    "draws": 100
+  },
+  "first": {},
+  "error": null
+}
